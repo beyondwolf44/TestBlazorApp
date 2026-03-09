@@ -1,0 +1,16 @@
+<!-- Title="Adding a string" -->
+<div>
+    @if(!mybool)
+    {
+        <p>You are not my bool</p>
+    }
+</div>
+<!-- Title="Adding a string" -->
+
+
+
+@code {
+    private string message = "Hello from region!";
+    private bool mybool { get; set; } = false;
+}
+
